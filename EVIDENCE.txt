@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.0.2, pluggy-1.6.0
+rootdir: /root/cain-studio-platform
+configfile: pytest.ini
+plugins: anyio-4.15.1, hypothesis-6.169.0, timeout-2.4.0, xdist-3.8.0, typeguard-4.4.4, asyncio-1.3.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 16 items
+
+cain-microservices/tee-verifier/test_attest.py .............             [ 81%]
+cain-microservices/tee-verifier/test_main.py ...                         [100%]
+
+=============================== warnings summary ===============================
+cain-microservices/tee-verifier/test_attest.py::test_real_snp_report_verifies_with_chip_and_tcb_binding
+cain-microservices/tee-verifier/test_attest.py::test_snp_tampered_measurement_fails_signature
+cain-microservices/tee-verifier/test_attest.py::test_snp_wrong_product_root_fails_chain
+cain-microservices/tee-verifier/test_attest.py::test_snp_other_chip_fails_binding
+cain-microservices/tee-verifier/test_attest.py::test_snp_expected_measurement_and_bad_length
+cain-microservices/tee-verifier/test_main.py::test_snp_api_signed_and_isolated
+  /root/cain-studio-platform/cain-microservices/tee-verifier/attest.py:212: CryptographyDeprecationWarning: Parsed a serial number which wasn't positive (i.e., it was negative or zero), which is disallowed by RFC 5280. Loading this certificate will cause an exception in a future release of cryptography.
+    vcek = x509.load_der_x509_certificate(vcek_der)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 16 passed, 6 warnings in 1.71s ========================

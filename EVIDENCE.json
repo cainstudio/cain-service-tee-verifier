@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-tee-verifier",
+ "component": "tee-verifier",
+ "description": "TEE verifier: hardware attestation appraisal (software path)",
+ "recorded_at": "2026-12-04T12:20:07.476932Z",
+ "command": "python3 -m pytest -q cain-microservices/tee-verifier",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "======================== 16 passed, 6 warnings in 1.71s ========================",
+ "evidence_sha256": "22a6cad73773eb5c4d9a0d9a952d8ab330d16ff7f329ce68022716f4583eca0a",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
